@@ -5,3 +5,4 @@ Simple GUI's:
 
 Your own Widgets:
 1) [Create your own widget.](https://github.com/worldOneo/GUI-API/wiki/Create-your-own-Widget)
+2) [Create a multipart-widget](https://github.com/worldOneo/GUI-API/wiki/Create-your-own-multipart-widget.)
