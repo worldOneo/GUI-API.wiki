@@ -26,4 +26,4 @@ public class CookieWidget extends AbstractWidget {
 ```
 
 # Done
-Now you cann add your widget like the button wiget from the tutorial [Your first GUI](https://github.com/worldOneo/GUI-API/wiki/Your-first-GUI-with-one-widget.). (Except you dont have to set the material!)
+Now you can add your widget like the button wiget from the tutorial [Your first GUI](https://github.com/worldOneo/GUI-API/wiki/Your-first-GUI-with-one-widget.). (Except you dont have to set the material!)
