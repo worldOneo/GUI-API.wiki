@@ -1,5 +1,5 @@
 # What is a widget?
-A widget is just a class with implements the interface "IWidget".
+A widget is just a class which implements the interface "IWidget".
 The most import function is the `ItemStack render();` function it defines the look of the widget.
 
 ## Create your own
